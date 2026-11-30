@@ -95,7 +95,7 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
   > Validate: largest Lyapunov exponent crosses zero at g = 1 (within 0.1 for N ≥ 1000); for g > 1 the autocorrelation matches the dynamic mean-field (classical particle in a potential) solution.
 - [x] Fokker–Planck population density for LIF neurons (Brunel & Hakim 1999) (`src/lif_fokker_planck.py`)
   > Validate: stationary density and firing rate match the Siegert closed form; finite-difference PDE solution matches a large direct LIF population simulation after a step in input (rate transient within 5%).
-- [ ] Reduced Wong–Wang (2006) attractor model of perceptual decisions (`src/wong_wang_decision.py`)
+- [x] Reduced Wong–Wang (2006) attractor model of perceptual decisions (`src/wong_wang_decision.py`)
   > Validate: fixed points and saddle from the two-variable mean-field equations agree with simulation; psychometric and chronometric curves vs coherence qualitatively match Wong & Wang fig. 4 (Weibull threshold reported).
 
 ## Renewal note

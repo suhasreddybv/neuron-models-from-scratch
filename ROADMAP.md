@@ -100,7 +100,7 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
 
 ## Tier 7 — Further extensions
 
-- [ ] Amari (1977) neural field: stationary bumps and travelling fronts
+- [x] Amari (1977) neural field: stationary bumps and travelling fronts (`src/amari_neural_field.py`)
   > Validate: bump width from simulation of the 1-D field with Heaviside firing rate matches Amari's existence condition W(a) = h (within 2%); stability of the wide vs narrow bump as predicted by the sign of w(a); front speed matches the closed-form travelling-wave speed for an exponential kernel within 5%.
 - [ ] Calcium-based synaptic plasticity (Graupner & Brunel 2012)
   > Validate: time spent above the potentiation and depression thresholds computed from simulated calcium matches the closed-form expressions for pre/post pairs; reproduce the STDP curve of their fig. 2 (DP parameter set) and the frequency dependence of pairing protocols qualitatively.

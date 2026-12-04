@@ -104,7 +104,7 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
   > Validate: bump width from simulation of the 1-D field with Heaviside firing rate matches Amari's existence condition W(a) = h (within 2%); stability of the wide vs narrow bump as predicted by the sign of w(a); front speed matches the closed-form travelling-wave speed for an exponential kernel within 5%.
 - [x] Calcium-based synaptic plasticity (Graupner & Brunel 2012) (`src/calcium_plasticity.py`)
   > Validate: time spent above the potentiation and depression thresholds computed from simulated calcium matches the closed-form expressions for pre/post pairs; reproduce the STDP curve of their fig. 2 (DP parameter set) and the frequency dependence of pairing protocols qualitatively.
-- [ ] FORCE learning in a chaotic rate network (Sussillo & Abbott 2009)
+- [x] FORCE learning in a chaotic rate network (Sussillo & Abbott 2009) (`src/force_learning.py`)
   > Validate: recursive-least-squares training of the readout reproduces a periodic target (sum of sinusoids) with test-phase normalised MSE < 0.05 after training stops; untrained network with g = 1.5 is chaotic (positive largest Lyapunov exponent, consistent with `src/rate_chaos.py`).
 - [ ] Efficient balanced spike coding network (Boerlin, Machens & Denève 2013)
   > Validate: the spike-based readout tracks the target linear dynamical system x' = Ax + c with RMS error that falls as ~1/N (log–log slope −1 ± 0.2) at fixed total rate; individual neurons fire irregularly (CV > 0.8) while the readout stays precise.

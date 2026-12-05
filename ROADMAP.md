@@ -106,7 +106,7 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
   > Validate: time spent above the potentiation and depression thresholds computed from simulated calcium matches the closed-form expressions for pre/post pairs; reproduce the STDP curve of their fig. 2 (DP parameter set) and the frequency dependence of pairing protocols qualitatively.
 - [x] FORCE learning in a chaotic rate network (Sussillo & Abbott 2009) (`src/force_learning.py`)
   > Validate: recursive-least-squares training of the readout reproduces a periodic target (sum of sinusoids) with test-phase normalised MSE < 0.05 after training stops; untrained network with g = 1.5 is chaotic (positive largest Lyapunov exponent, consistent with `src/rate_chaos.py`).
-- [ ] Efficient balanced spike coding network (Boerlin, Machens & Denève 2013)
+- [x] Efficient balanced spike coding network (Boerlin, Machens & Denève 2013) (`src/spike_coding_network.py`)
   > Validate: the spike-based readout tracks the target linear dynamical system x' = Ax + c with RMS error that falls as ~1/N (log–log slope −1 ± 0.2) at fixed total rate; individual neurons fire irregularly (CV > 0.8) while the readout stays precise.
 - [ ] Grid cells from a continuous attractor network (Burak & Fiete 2009)
   > Validate: grid period of the population pattern matches the wavelength of the most unstable Fourier mode of the connectivity kernel (within 5%); path integration along a simulated random trajectory keeps position error below one grid period over 60 s in the periodic network.

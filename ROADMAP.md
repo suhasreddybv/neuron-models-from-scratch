@@ -108,7 +108,7 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
   > Validate: recursive-least-squares training of the readout reproduces a periodic target (sum of sinusoids) with test-phase normalised MSE < 0.05 after training stops; untrained network with g = 1.5 is chaotic (positive largest Lyapunov exponent, consistent with `src/rate_chaos.py`).
 - [x] Efficient balanced spike coding network (Boerlin, Machens & Denève 2013) (`src/spike_coding_network.py`)
   > Validate: the spike-based readout tracks the target linear dynamical system x' = Ax + c with RMS error that falls as ~1/N (log–log slope −1 ± 0.2) at fixed total rate; individual neurons fire irregularly (CV > 0.8) while the readout stays precise.
-- [ ] Grid cells from a continuous attractor network (Burak & Fiete 2009)
+- [x] Grid cells from a continuous attractor network (Burak & Fiete 2009) (`src/grid_cells_attractor.py`)
   > Validate: grid period of the population pattern matches the wavelength of the most unstable Fourier mode of the connectivity kernel (within 5%); path integration along a simulated random trajectory keeps position error below one grid period over 60 s in the periodic network.
 
 ## Renewal note

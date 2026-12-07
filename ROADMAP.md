@@ -111,6 +111,19 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
 - [x] Grid cells from a continuous attractor network (Burak & Fiete 2009) (`src/grid_cells_attractor.py`)
   > Validate: grid period of the population pattern matches the wavelength of the most unstable Fourier mode of the connectivity kernel (within 5%); path integration along a simulated random trajectory keeps position error below one grid period over 60 s in the periodic network.
 
+## Tier 8 — Theory and learning extensions
+
+- [ ] Sparse coding with a locally competitive algorithm (Olshausen & Field 1996; Rozell et al. 2008)
+  > Validate: LCA fixed point with soft thresholding matches the LASSO solution from an independent coordinate-descent solver (relative error < 1e-3); dictionary learning on synthetic data generated from a known sparse dictionary recovers > 90% of ground-truth atoms (|cosine| > 0.95).
+- [ ] Phase reduction of a limit-cycle neuron via the adjoint method (Ermentrout & Kopell 1991; Brown, Moehlis & Holmes 2004)
+  > Validate: infinitesimal PRC of HH (or Morris–Lecar) from the adjoint equation matches the PRC measured by direct small-pulse perturbation (normalised RMS error < 5%); phase-locked states of two weakly coupled cells predicted from the odd part of the interaction function H agree with simulated phase differences.
+- [ ] Tempotron learning rule (Gütig & Sompolinsky 2006)
+  > Validate: LIF tempotron with N = 500 afferents classifies random spike-pattern sets perfectly below capacity; capacity α_c (patterns per synapse at 50% failure to converge) is within 20% of the paper's reported value for τ_m = 15 ms, τ_s = 3.75 ms (their fig. 3).
+- [ ] Linear response of the noisy LIF to sinusoidal input (Brunel, Chance, Fourcaud & Abbott 2001)
+  > Validate: amplitude and phase of the firing-rate modulation from a large direct simulation match the closed-form linear response (parabolic-cylinder functions) within 10% across 1–1000 Hz; high-frequency amplitude decays as 1/√f for white-noise input.
+- [ ] Synfire chain propagation of pulse packets (Diesmann, Gewaltig & Aertsen 1999)
+  > Validate: the (a, σ) state-space flow of pulse packets through 10 groups of 100 LIF neurons shows an attracting fixed point and a separatrix as in their fig. 3; the fixed-point spread σ* is within 25% of the published ~0.5 ms and the separatrix lies between the published bounds of activity.
+
 ## Renewal note
 
 The GitHub token used by the daily job is a fine-grained PAT scoped to this repository. Check its expiry on github.com → Settings → Developer settings; the job will fail at `git push` once it lapses.

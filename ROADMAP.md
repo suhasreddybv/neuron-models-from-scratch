@@ -113,7 +113,7 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
 
 ## Tier 8 — Theory and learning extensions
 
-- [ ] Sparse coding with a locally competitive algorithm (Olshausen & Field 1996; Rozell et al. 2008)
+- [x] Sparse coding with a locally competitive algorithm (Olshausen & Field 1996; Rozell et al. 2008) (`src/sparse_coding_lca.py`)
   > Validate: LCA fixed point with soft thresholding matches the LASSO solution from an independent coordinate-descent solver (relative error < 1e-3); dictionary learning on synthetic data generated from a known sparse dictionary recovers > 90% of ground-truth atoms (|cosine| > 0.95).
 - [ ] Phase reduction of a limit-cycle neuron via the adjoint method (Ermentrout & Kopell 1991; Brown, Moehlis & Holmes 2004)
   > Validate: infinitesimal PRC of HH (or Morris–Lecar) from the adjoint equation matches the PRC measured by direct small-pulse perturbation (normalised RMS error < 5%); phase-locked states of two weakly coupled cells predicted from the odd part of the interaction function H agree with simulated phase differences.

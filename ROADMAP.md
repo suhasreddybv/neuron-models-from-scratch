@@ -117,7 +117,7 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
   > Validate: LCA fixed point with soft thresholding matches the LASSO solution from an independent coordinate-descent solver (relative error < 1e-3); dictionary learning on synthetic data generated from a known sparse dictionary recovers > 90% of ground-truth atoms (|cosine| > 0.95).
 - [x] Phase reduction of a limit-cycle neuron via the adjoint method (Ermentrout & Kopell 1991; Brown, Moehlis & Holmes 2004) (`src/phase_reduction_adjoint.py`)
   > Validate: infinitesimal PRC of HH (or Morris–Lecar) from the adjoint equation matches the PRC measured by direct small-pulse perturbation (normalised RMS error < 5%); phase-locked states of two weakly coupled cells predicted from the odd part of the interaction function H agree with simulated phase differences.
-- [ ] Tempotron learning rule (Gütig & Sompolinsky 2006)
+- [x] Tempotron learning rule (Gütig & Sompolinsky 2006) (`src/tempotron.py`)
   > Validate: LIF tempotron with N = 500 afferents classifies random spike-pattern sets perfectly below capacity; capacity α_c (patterns per synapse at 50% failure to converge) is within 20% of the paper's reported value for τ_m = 15 ms, τ_s = 3.75 ms (their fig. 3).
 - [ ] Linear response of the noisy LIF to sinusoidal input (Brunel, Chance, Fourcaud & Abbott 2001)
   > Validate: amplitude and phase of the firing-rate modulation from a large direct simulation match the closed-form linear response (parabolic-cylinder functions) within 10% across 1–1000 Hz; high-frequency amplitude decays as 1/√f for white-noise input.

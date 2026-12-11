@@ -119,7 +119,7 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
   > Validate: infinitesimal PRC of HH (or Morris–Lecar) from the adjoint equation matches the PRC measured by direct small-pulse perturbation (normalised RMS error < 5%); phase-locked states of two weakly coupled cells predicted from the odd part of the interaction function H agree with simulated phase differences.
 - [x] Tempotron learning rule (Gütig & Sompolinsky 2006) (`src/tempotron.py`)
   > Validate: LIF tempotron with N = 500 afferents classifies random spike-pattern sets perfectly below capacity; capacity α_c (patterns per synapse at 50% failure to converge) is within 20% of the paper's reported value for τ_m = 15 ms, τ_s = 3.75 ms (their fig. 3).
-- [ ] Linear response of the noisy LIF to sinusoidal input (Brunel, Chance, Fourcaud & Abbott 2001)
+- [x] Linear response of the noisy LIF to sinusoidal input (Brunel, Chance, Fourcaud & Abbott 2001) (`src/lif_linear_response.py`)
   > Validate: amplitude and phase of the firing-rate modulation from a large direct simulation match the closed-form linear response (parabolic-cylinder functions) within 10% across 1–1000 Hz; high-frequency amplitude decays as 1/√f for white-noise input.
 - [ ] Synfire chain propagation of pulse packets (Diesmann, Gewaltig & Aertsen 1999)
   > Validate: the (a, σ) state-space flow of pulse packets through 10 groups of 100 LIF neurons shows an attracting fixed point and a separatrix as in their fig. 3; the fixed-point spread σ* is within 25% of the published ~0.5 ms and the separatrix lies between the published bounds of activity.

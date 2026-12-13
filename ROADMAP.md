@@ -124,6 +124,19 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
 - [x] Synfire chain propagation of pulse packets (Diesmann, Gewaltig & Aertsen 1999) (`src/synfire_chain.py`)
   > Validate: the (a, σ) state-space flow of pulse packets through 10 groups of 100 LIF neurons shows an attracting fixed point and a separatrix as in their fig. 3; the fixed-point spread σ* is within 25% of the published ~0.5 ms and the separatrix lies between the published bounds of activity.
 
+## Tier 9 — Mean-field theory, coding and reinforcement
+
+- [ ] Exact mean-field firing-rate equations for QIF networks (Montbrió, Pazó & Roxin 2015)
+  > Validate: the two-variable (r, v) equations reproduce the population rate of a direct simulation of N ≥ 10 000 all-to-all QIF neurons with Lorentzian-distributed η after a step in input (rate time course within 5% RMS); fixed points and the bistable region in the (η̄, J) plane agree with the closed-form saddle-node boundary within 2%.
+- [ ] Ring model of orientation tuning (Ben-Yishai, Bar-Or & Sompolinsky 1995)
+  > Validate: tuning width of the stationary bump in the marginal (broad-tuning) regime matches the closed-form self-consistent width from the paper within 3%; the transition from the homogeneous to the marginal phase occurs at the analytical J₂ = 2 (sweep within 0.1); contrast invariance of tuning width.
+- [ ] PING gamma oscillations in an E–I network of spiking neurons (Börgers & Kopell 2003)
+  > Validate: the oscillation period scales with the decay time of inhibition as predicted by the release-from-inhibition estimate T ≈ τ_I ln(g_IE/ g*) (relative error < 10% across τ_I = 5–20 ms); the E-cell suppression regime appears when external drive to I-cells is raised, as in their phase diagram.
+- [ ] Probabilistic population codes and optimal cue combination (Ma, Beck, Latham & Pouget 2006)
+  > Validate: summing Poisson population activities from two cues yields a decoded posterior whose variance matches 1/(1/σ₁² + 1/σ₂²) within 5%; the maximum-likelihood decoder's variance reaches the Cramér–Rao bound (1/Fisher information) for large populations.
+- [ ] Temporal-difference learning and dopamine prediction errors (Schultz, Dayan & Montague 1997)
+  > Validate: learned state values converge to the closed-form discounted return for a tapped-delay-line (complete serial compound) stimulus representation (max error < 1e-3); the prediction-error peak transfers from reward to the conditioned stimulus during learning and a dip appears at the omitted-reward time.
+
 ## Renewal note
 
 The GitHub token used by the daily job is a fine-grained PAT scoped to this repository. Check its expiry on github.com → Settings → Developer settings; the job will fail at `git push` once it lapses.

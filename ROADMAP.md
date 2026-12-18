@@ -132,7 +132,7 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
   > Validate: tuning width of the stationary bump in the marginal (broad-tuning) regime matches the closed-form self-consistent width from the paper within 3%; the transition from the homogeneous to the marginal phase occurs at the analytical J₂ = 2 (sweep within 0.1); contrast invariance of tuning width.
 - [x] PING gamma oscillations in an E–I network of spiking neurons (Börgers & Kopell 2003) (`src/ping_gamma.py`)
   > Validate: the oscillation period scales with the decay time of inhibition as predicted by the release-from-inhibition estimate T ≈ τ_I ln(g_IE/ g*) (relative error < 10% across τ_I = 5–20 ms); the E-cell suppression regime appears when external drive to I-cells is raised, as in their phase diagram.
-- [ ] Probabilistic population codes and optimal cue combination (Ma, Beck, Latham & Pouget 2006)
+- [x] Probabilistic population codes and optimal cue combination (Ma, Beck, Latham & Pouget 2006) (`src/probabilistic_population_codes.py`)
   > Validate: summing Poisson population activities from two cues yields a decoded posterior whose variance matches 1/(1/σ₁² + 1/σ₂²) within 5%; the maximum-likelihood decoder's variance reaches the Cramér–Rao bound (1/Fisher information) for large populations.
 - [ ] Temporal-difference learning and dopamine prediction errors (Schultz, Dayan & Montague 1997)
   > Validate: learned state values converge to the closed-form discounted return for a tapped-delay-line (complete serial compound) stimulus representation (max error < 1e-3); the prediction-error peak transfers from reward to the conditioned stimulus during learning and a dip appears at the omitted-reward time.

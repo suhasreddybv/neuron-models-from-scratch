@@ -134,7 +134,7 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
   > Validate: the oscillation period scales with the decay time of inhibition as predicted by the release-from-inhibition estimate T ≈ τ_I ln(g_IE/ g*) (relative error < 10% across τ_I = 5–20 ms); the E-cell suppression regime appears when external drive to I-cells is raised, as in their phase diagram.
 - [x] Probabilistic population codes and optimal cue combination (Ma, Beck, Latham & Pouget 2006) (`src/probabilistic_population_codes.py`)
   > Validate: summing Poisson population activities from two cues yields a decoded posterior whose variance matches 1/(1/σ₁² + 1/σ₂²) within 5%; the maximum-likelihood decoder's variance reaches the Cramér–Rao bound (1/Fisher information) for large populations.
-- [ ] Temporal-difference learning and dopamine prediction errors (Schultz, Dayan & Montague 1997)
+- [x] Temporal-difference learning and dopamine prediction errors (Schultz, Dayan & Montague 1997) (`src/td_dopamine.py`)
   > Validate: learned state values converge to the closed-form discounted return for a tapped-delay-line (complete serial compound) stimulus representation (max error < 1e-3); the prediction-error peak transfers from reward to the conditioned stimulus during learning and a dip appears at the omitted-reward time.
 
 ## Renewal note

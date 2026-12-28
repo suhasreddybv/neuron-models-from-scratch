@@ -137,6 +137,19 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
 - [x] Temporal-difference learning and dopamine prediction errors (Schultz, Dayan & Montague 1997) (`src/td_dopamine.py`)
   > Validate: learned state values converge to the closed-form discounted return for a tapped-delay-line (complete serial compound) stimulus representation (max error < 1e-3); the prediction-error peak transfers from reward to the conditioned stimulus during learning and a dip appears at the omitted-reward time.
 
+## Tier 10 — Learning rules, system identification and memory
+
+- [ ] BCM rule with a sliding modification threshold (Bienenstock, Cooper & Munro 1982; Intrator & Cooper 1992)
+  > Validate: for inputs drawn from K linearly independent patterns, the learned weight vector converges to one of the closed-form selective fixed points (response to one pattern = 1/p_k-scaled value, zero to the rest; relative error < 1%); the threshold θ_M tracks E[y²] and the selective state loses stability when τ_θ exceeds the linear-stability bound derived from the averaged equations (sweep within 10%).
+- [ ] Spike-triggered average and covariance identification of an LNP neuron (Schwartz, Pillow, Rust & Simoncelli 2006)
+  > Validate: STA and the significant STC eigenvectors recover the ground-truth filter subspace of a simulated two-filter LNP model (largest principal angle < 10° with 10⁵ spikes); eigenvalues outside the shuffled-spike null band are exactly the planted ones; the recovered subspace error falls as ~1/√(spike count) (log–log slope −0.5 ± 0.1).
+- [ ] Successor representation learned by TD (Dayan 1993; Stachenfeld, Botvinick & Gershman 2017)
+  > Validate: the TD-learned SR matrix under a random-walk policy on a grid converges to the closed form (I − γP)⁻¹ (max relative error < 1e-2); its leading eigenvectors match the analytic graph-Laplacian eigenfunctions (products of cosines) of the open arena (|cosine| > 0.99); place-field reshaping around a barrier is shown qualitatively.
+- [ ] Perceptron capacity of a sign-constrained Purkinje cell (Gardner 1988; Brunel, Hakim, Isope, Nadal & Barbour 2004)
+  > Validate: the perceptron learning rule's success probability vs α = P/N gives the Cover capacity α_c = 2 for unconstrained weights and α_c = 1 for non-negative weights at coding level f = 0.5 (each within 10% at N ≥ 200, feasibility cross-checked with a linear-programming solver); at capacity about half the excitatory synapses are silent (zero weight), as predicted by Brunel et al. (2004).
+- [ ] Synaptic theory of working memory via short-term facilitation (Mongillo, Barak & Tsodyks 2008)
+  > Validate: the reduced rate model with Tsodyks–Markram depression and facilitation has fixed points and a limit cycle (population spikes) that agree with a direct integration of the mean-field equations by `solve_ivp`; in the spiking LIF network the inter-population-spike interval scales with τ_D as predicted by the reduced model (within 15%), and the memory is reactivated by a non-specific read-out pulse after a silent delay shorter than ~τ_F.
+
 ## Renewal note
 
 The GitHub token used by the daily job is a fine-grained PAT scoped to this repository. Check its expiry on github.com → Settings → Developer settings; the job will fail at `git push` once it lapses.

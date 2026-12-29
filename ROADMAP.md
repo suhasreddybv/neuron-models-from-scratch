@@ -139,7 +139,7 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
 
 ## Tier 10 — Learning rules, system identification and memory
 
-- [ ] BCM rule with a sliding modification threshold (Bienenstock, Cooper & Munro 1982; Intrator & Cooper 1992)
+- [x] BCM rule with a sliding modification threshold (Bienenstock, Cooper & Munro 1982; Intrator & Cooper 1992) (`src/bcm_rule.py`)
   > Validate: for inputs drawn from K linearly independent patterns, the learned weight vector converges to one of the closed-form selective fixed points (response to one pattern = 1/p_k-scaled value, zero to the rest; relative error < 1%); the threshold θ_M tracks E[y²] and the selective state loses stability when τ_θ exceeds the linear-stability bound derived from the averaged equations (sweep within 10%).
 - [ ] Spike-triggered average and covariance identification of an LNP neuron (Schwartz, Pillow, Rust & Simoncelli 2006)
   > Validate: STA and the significant STC eigenvectors recover the ground-truth filter subspace of a simulated two-filter LNP model (largest principal angle < 10° with 10⁵ spikes); eigenvalues outside the shuffled-spike null band are exactly the planted ones; the recovered subspace error falls as ~1/√(spike count) (log–log slope −0.5 ± 0.1).

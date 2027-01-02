@@ -147,7 +147,7 @@ Edit this file freely: reorder, remove, or add rows. The job always takes the fi
   > Validate: the TD-learned SR matrix under a random-walk policy on a grid converges to the closed form (I − γP)⁻¹ (max relative error < 1e-2); its leading eigenvectors match the analytic graph-Laplacian eigenfunctions (products of cosines) of the open arena (|cosine| > 0.99); place-field reshaping around a barrier is shown qualitatively.
 - [x] Perceptron capacity of a sign-constrained Purkinje cell (Gardner 1988; Brunel, Hakim, Isope, Nadal & Barbour 2004) (`src/sign_constrained_perceptron.py`)
   > Validate: the perceptron learning rule's success probability vs α = P/N gives the Cover capacity α_c = 2 for unconstrained weights and α_c = 1 for non-negative weights at coding level f = 0.5 (each within 10% at N ≥ 200, feasibility cross-checked with a linear-programming solver); at capacity about half the excitatory synapses are silent (zero weight), as predicted by Brunel et al. (2004).
-- [ ] Synaptic theory of working memory via short-term facilitation (Mongillo, Barak & Tsodyks 2008)
+- [x] Synaptic theory of working memory via short-term facilitation (Mongillo, Barak & Tsodyks 2008) (`src/synaptic_working_memory.py`)
   > Validate: the reduced rate model with Tsodyks–Markram depression and facilitation has fixed points and a limit cycle (population spikes) that agree with a direct integration of the mean-field equations by `solve_ivp`; in the spiking LIF network the inter-population-spike interval scales with τ_D as predicted by the reduced model (within 15%), and the memory is reactivated by a non-specific read-out pulse after a silent delay shorter than ~τ_F.
 
 ## Renewal note
